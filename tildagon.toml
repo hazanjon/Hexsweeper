@@ -10,4 +10,4 @@ author = "Jon Hazan"
 license = "MIT"
 url = "https://github.com/hazanjon/hexsweeper"
 description = "A simple classic game with a 6 sided twist for the Tildagon!"
-version = 1
+version = "v1.0.1"
